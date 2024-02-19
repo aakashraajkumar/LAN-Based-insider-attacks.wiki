@@ -1,4 +1,4 @@
-### DNS SPOOFING USING ARP CACHE POISONING
+## DNS SPOOFING USING ARP CACHE POISONING
 
 The manipulation of the DNS response allows the attacker to redirect the victim's traffic to any website or web page of their choice. Once the victim's traffic is redirected to the attacker's website, the attacker can then perform various malicious activities, such as stealing login credentials, injecting malware, or intercepting sensitive data.
 
@@ -35,4 +35,19 @@ Now when we make the dns request for the domain mentioned in the etter.dns. serv
 
 
 
+## DOS attack using ARP poisoning
+
+This attack is used to flood a target system or network with an overwhelming amount of traffic to disrupt the normal functioning of the system or network. The purpose of this attack is to make the target system or network unavailable to legitimate users. The large amount of network could be http  requests or dns request and etc..
+
+The procedure follows the same as dns spoofing except the `etter.dns` and `etter.conf` part.
+
+![dos-attack1](https://github.com/aakashraajkumar/LAN-Based-insider-attacks/assets/73184652/740dbc99-03cd-40da-9cf3-7cfc5bf2e7d7)
+
+Here we need to enter the victim's ip who we are about to target and perfom attack.
+
+![dos-attack2](https://github.com/aakashraajkumar/LAN-Based-insider-attacks/assets/73184652/861a6c38-975b-4408-852f-fcd7242cbe6f)
+
+then we need to enter an unused IP to cover our identity. It will be the IP number seen by the victim.
+
+![dos-attack](https://github.com/aakashraajkumar/LAN-Based-insider-attacks/assets/73184652/86258b57-2087-4291-9228-31fcdfcf69b9)
 
